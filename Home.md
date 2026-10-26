@@ -8,13 +8,11 @@ Windows и Android работают самостоятельно; iPhone и iPad
 
 ### Установка на ваше устройство
 
-| Устройство | Инструкция |
-|---|---|
-| Компьютер с Windows x64 | [Установка и первый запуск](https://github.com/Dezodemius/October26/wiki/Windows) |
-| Роутер Netcraze / Keenetic ARM64 с Entware | [Подготовка роутера и установка](https://github.com/Dezodemius/October26/wiki/Router) |
-| Телевизор или приставка с Android TV / Google TV, Android 11+ | [Установка и настройка телевизора](https://github.com/Dezodemius/October26/wiki/Android-TV) |
-| Телефон или планшет с Android 11+ | [Установка Android-приложения](https://github.com/Dezodemius/October26/wiki/Android) |
-| iPhone или iPad | [Просмотр через Safari](https://github.com/Dezodemius/October26/wiki/iPhone-iPad) |
+- [Компьютер с Windows x64](https://github.com/Dezodemius/October26/wiki/Windows)
+- [Роутер Netcraze / Keenetic ARM64 с Entware](https://github.com/Dezodemius/October26/wiki/Router)
+- [Телевизор или приставка с Android TV / Google TV, Android 11+](https://github.com/Dezodemius/October26/wiki/Android-TV)
+- [Телефон или планшет с Android 11+](https://github.com/Dezodemius/October26/wiki/Android)
+- [iPhone или iPad — просмотр через Safari](https://github.com/Dezodemius/October26/wiki/iPhone-iPad)
 
 ### Настройка и использование
 
