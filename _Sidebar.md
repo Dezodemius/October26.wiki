@@ -11,6 +11,7 @@
 **Настройка**
 
 - [Описания и постеры](https://github.com/Dezodemius/October26/wiki/Catalog)
+- [Свой сервис постеров](https://github.com/Dezodemius/October26/wiki/Poster-service)
 - [Общий профиль](https://github.com/Dezodemius/October26/wiki/Shared-profile)
 
 [Скачать](https://github.com/Dezodemius/October26/releases/latest) · [Сообщить об ошибке](https://github.com/Dezodemius/October26/issues/new/choose)
